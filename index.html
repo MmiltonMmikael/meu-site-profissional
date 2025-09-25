@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Milton Mikael Cardoso - Desenvolvedor Front-end</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <a href="#intro" id="back-to-top" class="back-to-top hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 2l10 10-1.41 1.41L13 5.83V22h-2V5.83L3.41 13.41 2 12l10-10z"/>
+        </svg>
+    </a>
+
+    <section id="intro">
+        <div class="intro-content">
+            <h1>Olá, meu nome é <span class="highlight">Milton Mikael Cardoso</span></h1>
+            <p>Sou desenvolvedor de sistemas front-end com experiência em criar soluções digitais eficientes e modernas para empresas e projetos pessoais.</p>
+            <button class="cta-button" onclick="scrollToServices()">Conheça meus serviços</button>
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="container">
+            <h2>Meus Serviços</h2>
+            <p class="services-description">Meu objetivo é criar sistemas que facilitem o meio de trabalho da sua empresa ou em meio pessoal, oferecendo soluções personalizadas e eficientes.</p>
+            
+            <p class="instruction">Clique no trabalho que deseja para me contactar</p>
+            
+            <div class="services-grid">
+                <div class="service-box" onclick="selectService(1)">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M10 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h6c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 14H4V6h6v12zm10-12h-6v2h6v-2zm-6 4h4v2h-4v-2zm6 4h-6v2h6v-2z"/>
+                        </svg>
+                    </div>
+                    <h3>Sistema Básico Front-end</h3>
+                    <p>O projeto consiste no desenvolvimento de um sistema simples utilizando tecnologias de front-end. O objetivo é criar uma aplicação que seja funcional, intuitiva e de fácil acesso, servindo como apoio na realização de uma tarefa específica do dia a dia. A ideia é aplicar conceitos de HTML, CSS e JavaScript para construir uma interface organizada, com boa usabilidade e design responsivo, garantindo que o sistema possa ser acessado em diferentes dispositivos. Mesmo sendo um sistema básico, ele terá foco na praticidade e na experiência do usuário, mostrando como o front-end pode ser utilizado para resolver problemas de forma eficiente.</p>
+                    <div class="price">
+                        <p><strong>Preço:</strong> R$ 100,00 por hora ou R$ 500,00 site básico</p>
+                        <p class="note">*O preço pode variar de acordo com a complexidade do trabalho</p>
+                    </div>
+                    <div class="contact-button hidden" id="button-1">
+                        <button onclick="redirectToContact(1)">Pedir realização de trabalho</button>
+                    </div>
+                </div>
+                
+                <div class="service-box" onclick="selectService(2)">
+                    <div class="service-icon">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M12 11V6.92L13.82 8.75l.71-.71L12 5.5l-2.53 2.54.71.71L11 6.92V11zm7.41 1.58l-1.41-1.42L16 12.58l1.41 1.41-1.41 1.42-1.41-1.42L12 12.58l-2.42 2.41-1.41-1.42 1.41-1.41-1.41-1.42-1.42 1.42L4 12.58V19h16v-6.42l-2.59-2.58zM18 17h-4.42l1.58-1.58L16.58 14H18zM12 17H6v-2h6v2z"/>
+                        </svg>
+                    </div>
+                    <h3>Sistema Front-end e Back-end</h3>
+                    <p>Este projeto tem como proposta o desenvolvimento de um sistema mais avançado, unindo tanto o front-end quanto o back-end. A ideia é construir uma aplicação completa, capaz de oferecer múltiplas funcionalidades e atender de forma mais eficiente às necessidades do usuário. No front-end, o foco será a criação de uma interface interativa, responsiva e intuitiva, desenvolvida com HTML, CSS e JavaScript. Já no back-end, o sistema contará com lógica estruturada, integração com banco de dados e rotinas que garantam segurança, organização das informações e escalabilidade. O objetivo é entregar uma aplicação que não apenas facilite tarefas específicas, mas que também mostre a integração entre as camadas visuais e a lógica de funcionamento. Esse tipo de sistema proporciona ao usuário uma experiência completa, além de demonstrar o potencial do desenvolvimento web para criar soluções robustas e profissionais.</p>
+                    <div class="price">
+                        <p><strong>Preço:</strong> R$ 200,00 por hora ou R$ 500,00 site básico porém bem funcional</p>
+                        <p class="note">*O preço pode variar de acordo com a complexidade do trabalho</p>
+                    </div>
+                    <div class="contact-button hidden" id="button-2">
+                        <button onclick="redirectToContact(2)">Pedir realização de trabalho</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="hidden">
+        <div class="container">
+            <a href="#services" class="back-arrow-link" onclick="scrollToServices()">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                    <path d="M20 11H7.83l5.59-5.59L12 4l-8 8 8 8 1.41-1.41L7.83 13H20v-2z"/>
+                </svg>
+                Voltar
+            </a>
+            <h2>Entre em Contato</h2>
+            <p class="service-selected" id="selected-service"></p>
+            
+            <!-- ADICIONE ESTE CAMPO OCULTO NO FORMULÁRIO -->
+            <input type="hidden" id="service-type" name="service-type">
+            
+            <div class="contact-options">
+                <div class="contact-option">
+                    <h3>WhatsApp</h3>
+                    <p>Entre em contato diretamente pelo WhatsApp para uma conversa rápida.</p>
+                    <a href="https://wa.me/5519989721563?text=Olá! Gostaria de solicitar um orçamento para desenvolvimento." target="_blank" class="whatsapp-button">
+                        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj48cGF0aCBmaWxsPSIjZmZmZmZmIiBkPSJNNDEzLjk5OCAxMDAuMDAxYy0yMi4zMzctMjIuMzM3LTQ5LjE0NS0zMy41MDItNzguMTE0LTMzLjUwMnMtNTUuNzc3IDExLjE2NS03OC4xMTQgMzMuNTAyIDMzLjUwMiA0OS4xNDUgMzMuNTAyIDc4LjExNmMwIDguMDM5IDAuOTk1IDE1Ljk0NyAyLjk1OCAyMy42NjNsLTE4LjU0NyA2OC4wMjQgNjguMDI0LTE4LjU0N2M3LjcxNSAxLjk2MyAxNS42MjQgMi45NTggMjMuNjYzIDIuOTU4IDI4Ljk2OSAwIDU1Ljc3Ny0xMS4xNjUgNzguMTE0LTMzLjUwMiAyMi4zMzctMjIuMzM3IDMzLjUwMi00OS4xNDUgMzMuNTAyLTc4LjExNHMtMTEuMTY1LTU1Ljc3Ny0zMy41MDItNzguMTE0em0tNzguMTE0IDEzOC4xOTNjLTIyLjc1OSAwLTQ0LjE0NC04LjgzMi02MC4yNDUtMjQuODMzbC00LjI2OS00LjI2OS0yMi4wMzcgOC4wMzkgOC4wMzktMjIuMDM3LTQuMjY5LTQuMjY5Yy0xNi0xNi4xMDEtMjQuODMzLTM3LjQ4Ni0yNC44MzMtNjAuMjQ1czguODMyLTQ0LjE0NCAyNC44MzMtNjAuMjQ1YzE2LjEwMS0xNiA0Ny4zODQtNDcuMzg0IDYwLjI0NS02MC4yNDVzMzcuNDg2LTI0LjgzMyA2MC4yNDUtMjQuODMzIDQ0LjE0NCA4LjgzMiA2MC4yNDUgMjQuODMzIDI0LjgzMyAzNy40ODYgMjQuODMzIDYwLjI0NXMtOC44MzIgNDQuMTQ0LTI0LjgzMyA2MC4yNDUtMzcuNDg2IDI0LjgzMy02MC4yNDUgMjQuODMzeiIvPjxwYXRoIGZpbGw9IiNmZmZmZmYiIGQ9Ik0zNTQuMDEyIDI3OC4xMjVjLTUuNTIzIDAtMTAuOTc5LTAuODk4LTE2LjE2LTIuNjU2bC01MS4yMDQtMTguOTQ0LTE4Ljk0NCA1MS4yMDRjLTEuNzU4IDUuMTgxLTIuNjU2IDEwLjYzNy0yLjY1NiAxNi4xNiAwIDIxLjY1OSAxNy42MTQgMzkuMjczIDM5LjI3MyAzOS4yNzNzMzkuMjczLTE3LjYxNCAzOS4yNzMtMzkuMjczLTE3LjYxNC0zOS4yNzMtMzkuMjczLTM5LjI3M3ptLTI0LjgzMyAzOS4yNzNjMCA0LjQxOC0zLjU4MiA4LTggOHMtOC0zLjU4Mi04LTggMy41ODItOCA4LTggOCAzLjU4MiA4IDh6bS0xNi0xNmMwIDQuNDE4LTMuNTgyIDgtOCA4cy04LTMuNTgyLTgtOCAzLjU4Mi04IDgtOCA4IDMuNTgyIDggOHptMzIgMGMwIDQuNDE4LTMuNTgyIDgtOCA4cy04LTMuNTgyLTgtOCAzLjU4Mi04IDgtOCA4IDMuNTgyIDggOHoiLz48L3N2Zz4=" alt="WhatsApp">
+                        Entrar em contato via WhatsApp
+                    </a>
+                </div>
+                
+                <div class="contact-option">
+                    <h3>Formulário de Contato</h3>
+                    <p>Preencha o formulário abaixo e entrarei em contato o mais breve possível.</p>
+                    <form id="contact-form" action="https://formspree.io/f/xvgwgbek" method="POST">
+                        <div class="form-group">
+                            <label for="name">Seu Nome:</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Seu E-mail:</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Assunto:</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mensagem:</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit">Enviar Mensagem</button>
+                    </form>
+                    <div id="form-status"></div>
+                </div>
+            </div>
+            
+            <div class="portfolio-link">
+                <h3>Confira meu portfólio</h3>
+                <a href="https://mmiltonmmikael.github.io/meu-portifolio/" target="_blank">https://mmiltonmmikael.github.io/meu-portifolio/</a>
+            </div>
+            
+            <div class="hosting-info">
+                <h3>Sobre a hospedagem do site</h3>
+                <p>Eu sou o criador do código e irei fornecer todo o código com explicações detalhadas de funcionamento. Para colocar o site no ar é necessário um domínio e hospedagem, que têm custos adicionais. Como alternativa prática e funcional, posso disponibilizar o site através do GitHub Pages, que oferece uma URL direta para acesso. Esta é uma solução econômica e eficiente para a maioria dos projetos.</p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 - Todas as diretrizes voltadas para Milton Mikael Cardoso, desenvolvedor front-end.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
